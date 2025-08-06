@@ -20,7 +20,7 @@ module bozsfidel::MyToken {
         decimals: u8,
         total_supply: u64,
         ctx: &mut tx_context::TxContext):
-        coin::Coin<SUI> {
+        coin::Coin<T> {
         let token_info = Token {
             name,
             symbol,
